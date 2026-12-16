@@ -71,8 +71,8 @@ text { font-family: 'JBMono', ui-monospace, SFMono-Regular, Menlo, monospace; }
 <rect x="62" y="120" width="58" height="14" rx="3" fill="#E2E8F0" opacity="0.35"/>
 <rect x="62" y="102" width="58" height="14" rx="3" fill="#E2E8F0" opacity="0.35"/>
 
-      <text x="91" y="164" font-size="16" font-weight="700" text-anchor="middle" fill="#10B981">41</text>
-      <text x="91" y="308" font-size="13" font-weight="700" text-anchor="middle" class="t-muted">Contribs</text>
+      <text x="91" y="164" font-size="16" font-weight="700" text-anchor="middle" fill="#10B981">49</text>
+      <text x="91" y="308" font-size="13" font-weight="700" text-anchor="middle" class="t-muted">Commits</text>
     
 <rect class="sq-anim" style="animation-delay:0.14s" x="176" y="264" width="58" height="14" rx="3" fill="#38BDF8" opacity="0.74"/>
 <rect class="sq-anim" style="animation-delay:0.20s" x="176" y="246" width="58" height="14" rx="3" fill="#38BDF8" opacity="1.00"/>
@@ -127,7 +127,7 @@ text { font-family: 'JBMono', ui-monospace, SFMono-Regular, Menlo, monospace; }
 <rect x="518" y="120" width="58" height="14" rx="3" fill="#E2E8F0" opacity="0.35"/>
 <rect x="518" y="102" width="58" height="14" rx="3" fill="#E2E8F0" opacity="0.35"/>
 
-      <text x="547" y="200" font-size="16" font-weight="700" text-anchor="middle" fill="#A855F7">19</text>
+      <text x="547" y="200" font-size="16" font-weight="700" text-anchor="middle" fill="#A855F7">20</text>
       <text x="547" y="308" font-size="13" font-weight="700" text-anchor="middle" class="t-muted">Repos</text>
     
   

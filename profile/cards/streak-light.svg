@@ -80,22 +80,22 @@ text { font-family: 'JBMono', ui-monospace, SFMono-Regular, Menlo, monospace; }
 <rect class=""  x="65.0" y="111.0" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
 <rect class=""  x="65.0" y="127.5" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
 <rect class=""  x="65.0" y="144.0" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
-<rect class=""  x="65.0" y="160.5" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
+<rect class=""  x="65.0" y="160.5" width="13" height="13" rx="3" fill="#40C463" opacity="1"/>
 <rect class=""  x="65.0" y="177.0" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
 <rect class=""  x="81.5" y="78.0" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
 <rect class=""  x="81.5" y="94.5" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
 <rect class=""  x="81.5" y="111.0" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
 <rect class=""  x="81.5" y="127.5" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
 <rect class=""  x="81.5" y="144.0" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
-<rect class=""  x="81.5" y="160.5" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
-<rect class=""  x="81.5" y="177.0" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
+<rect class=""  x="81.5" y="160.5" width="13" height="13" rx="3" fill="#216E39" opacity="1"/>
+<rect class=""  x="81.5" y="177.0" width="13" height="13" rx="3" fill="#40C463" opacity="1"/>
 <rect class=""  x="98.0" y="78.0" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
 <rect class=""  x="98.0" y="94.5" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
 <rect class=""  x="98.0" y="111.0" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
 <rect class=""  x="98.0" y="127.5" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
 <rect class=""  x="98.0" y="144.0" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
 <rect class=""  x="98.0" y="160.5" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
-<rect class=""  x="98.0" y="177.0" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
+<rect class=""  x="98.0" y="177.0" width="13" height="13" rx="3" fill="#40C463" opacity="1"/>
 <rect class=""  x="114.5" y="78.0" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
 <rect class=""  x="114.5" y="94.5" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
 <rect class=""  x="114.5" y="111.0" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
@@ -116,12 +116,12 @@ text { font-family: 'JBMono', ui-monospace, SFMono-Regular, Menlo, monospace; }
 <rect class=""  x="147.5" y="127.5" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
 <rect class=""  x="147.5" y="144.0" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
 <rect class=""  x="147.5" y="160.5" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
-<rect class=""  x="147.5" y="177.0" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
+<rect class=""  x="147.5" y="177.0" width="13" height="13" rx="3" fill="#9BE9A8" opacity="1"/>
 <rect class=""  x="164.0" y="78.0" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
-<rect class=""  x="164.0" y="94.5" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
+<rect class=""  x="164.0" y="94.5" width="13" height="13" rx="3" fill="#9BE9A8" opacity="1"/>
 <rect class=""  x="164.0" y="111.0" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
 <rect class=""  x="164.0" y="127.5" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
-<rect class=""  x="164.0" y="144.0" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
+<rect class=""  x="164.0" y="144.0" width="13" height="13" rx="3" fill="#9BE9A8" opacity="1"/>
 <rect class=""  x="164.0" y="160.5" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
 <rect class=""  x="164.0" y="177.0" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
 <rect class=""  x="180.5" y="78.0" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
@@ -134,8 +134,8 @@ text { font-family: 'JBMono', ui-monospace, SFMono-Regular, Menlo, monospace; }
 <rect class=""  x="197.0" y="78.0" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
 <rect class=""  x="197.0" y="94.5" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
 <rect class=""  x="197.0" y="111.0" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
-<rect class=""  x="197.0" y="127.5" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
-<rect class=""  x="197.0" y="144.0" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
+<rect class=""  x="197.0" y="127.5" width="13" height="13" rx="3" fill="#40C463" opacity="1"/>
+<rect class=""  x="197.0" y="144.0" width="13" height="13" rx="3" fill="#9BE9A8" opacity="1"/>
 <rect class=""  x="197.0" y="160.5" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
 <rect class=""  x="197.0" y="177.0" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
 <rect class=""  x="213.5" y="78.0" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
@@ -150,7 +150,7 @@ text { font-family: 'JBMono', ui-monospace, SFMono-Regular, Menlo, monospace; }
 <rect class=""  x="230.0" y="111.0" width="13" height="13" rx="3" fill="#30A14E" opacity="1"/>
 <rect class=""  x="230.0" y="127.5" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
 <rect class=""  x="230.0" y="144.0" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
-<rect class=""  x="230.0" y="160.5" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
+<rect class=""  x="230.0" y="160.5" width="13" height="13" rx="3" fill="#40C463" opacity="1"/>
 <rect class=""  x="230.0" y="177.0" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
 <rect class=""  x="246.5" y="78.0" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
 <rect class=""  x="246.5" y="94.5" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
@@ -202,7 +202,7 @@ text { font-family: 'JBMono', ui-monospace, SFMono-Regular, Menlo, monospace; }
 <rect class=""  x="345.5" y="160.5" width="13" height="13" rx="3" fill="#9BE9A8" opacity="1"/>
 <rect class=""  x="345.5" y="177.0" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
 <rect class=""  x="362.0" y="78.0" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
-<rect class=""  x="362.0" y="94.5" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
+<rect class=""  x="362.0" y="94.5" width="13" height="13" rx="3" fill="#216E39" opacity="1"/>
 <rect class=""  x="362.0" y="111.0" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
 <rect class=""  x="362.0" y="127.5" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
 <rect class=""  x="362.0" y="144.0" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
@@ -421,20 +421,20 @@ text { font-family: 'JBMono', ui-monospace, SFMono-Regular, Menlo, monospace; }
 <rect class=""  x="873.5" y="78.0" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
 <rect class=""  x="873.5" y="94.5" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
 <rect class=""  x="873.5" y="111.0" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
-<rect class=""  x="873.5" y="127.5" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
+<rect class=""  x="873.5" y="127.5" width="13" height="13" rx="3" fill="#40C463" opacity="1"/>
     
       <rect class="panel-bg" x="918" y="62" width="334" height="60" rx="9"/>
       <rect x="930" y="78" width="10" height="28" rx="3" fill="#10B981"/>
       <text x="950" y="86" font-size="12" class="t-muted">Total Contributions</text>
-      <text x="950" y="107" font-size="16" font-weight="700" class="t-main">41</text>
+      <text x="950" y="107" font-size="16" font-weight="700" class="t-main">72</text>
       <text x="1238" y="106" font-size="11" text-anchor="end" class="t-muted">Past 365 days</text>
     
 
       <rect class="panel-bg" x="918" y="132" width="334" height="60" rx="9"/>
       <rect x="930" y="148" width="10" height="28" rx="3" fill="#38BDF8"/>
       <text x="950" y="156" font-size="12" class="t-muted">Current Streak</text>
-      <text x="950" y="177" font-size="16" font-weight="700" class="t-main">0 days</text>
-      <text x="1238" y="176" font-size="11" text-anchor="end" class="t-muted">Active window</text>
+      <text x="950" y="177" font-size="16" font-weight="700" class="t-main">1 days</text>
+      <text x="1238" y="176" font-size="11" text-anchor="end" class="t-muted">2026-12-16 → 2026-12-16</text>
     
 
       <rect class="panel-bg" x="918" y="202" width="334" height="60" rx="9"/>
