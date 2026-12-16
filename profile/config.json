@@ -1,0 +1,185 @@
+{
+  "username": "Chandra-pwr",
+  "header": {
+    "pixelName": "CHANDRA",
+    "fullName": "Chandra Prakash Digarse",
+    "role": "Cloud & DevOps Engineer",
+    "focus": "AWS · Kubernetes · Terraform · CI/CD · GitOps",
+    "company": "Gremio Technologies Pvt. Ltd.",
+    "location": "Nagpur, India",
+    "terminalPrompt": "whoami → cloud-infra · eks · zero-downtime · observability",
+    "leftPanel": {
+      "mode": "devops-infinity",
+      "leftTag": "DEV",
+      "rightTag": "OPS",
+      "caption": "CONTINUOUS INTEGRATION  ∞  CONTINUOUS DELIVERY",
+      "colors": ["#38BDF8", "#60A5FA", "#818CF8", "#A855F7", "#EC4899", "#F59E0B", "#10B981", "#22D3EE"]
+    },
+    "avatar": "profile/avatar.jpg",
+    "avatarCrop": {
+      "top": 0.02,
+      "left": 0.14,
+      "size": 0.72,
+      "bgThreshold": 220
+    }
+  },
+  "animation": {
+    "cycleSeconds": 12
+  },
+  "theme": {
+    "light": {
+      "bg": "#F8FAFC",
+      "border": "#CBD5E1",
+      "text": "#0F172A",
+      "muted": "#475569",
+      "panelBg": "#F1F5F9",
+      "squares": ["#E2E8F0", "#7DD3FC", "#38BDF8", "#0284C7", "#0369A1"],
+      "rainbow": ["#0284C7", "#2563EB", "#7C3AED", "#DB2777", "#D97706", "#059669"],
+      "streakSquares": ["#E2E8F0", "#9BE9A8", "#40C463", "#30A14E", "#216E39"],
+      "avatarShades": ["#E2E8F0", "#BAE6FD", "#7DD3FC", "#38BDF8", "#0EA5E9", "#0284C7", "#075985"]
+    },
+    "dark": {
+      "bg": "#080D16",
+      "border": "#1B2A3E",
+      "text": "#F1F5F9",
+      "muted": "#8AA2BE",
+      "panelBg": "#0E1624",
+      "squares": ["#131F31", "#0C4A6E", "#0284C7", "#0EA5E9", "#38BDF8"],
+      "rainbow": ["#38BDF8", "#60A5FA", "#A855F7", "#F472B6", "#F59E0B", "#10B981"],
+      "streakSquares": ["#131F31", "#0E4429", "#006D32", "#26A641", "#39D353"],
+      "avatarShades": ["#0F1E2E", "#103252", "#0E4B7A", "#0369A1", "#0284C7", "#0EA5E9", "#7DD3FC"]
+    }
+  },
+  "pipeline": {
+    "command": "devops-pipeline --cluster aws-eks --mode gitops",
+    "stages": [
+      { "title": "Code", "sub": "Git PRs", "icon": "github", "color": "#A78BFA" },
+      { "title": "CI Build", "sub": "GH Actions", "icon": "githubactions", "color": "#38BDF8" },
+      { "title": "Container", "sub": "Docker / ECR", "icon": "docker", "color": "#2496ED" },
+      { "title": "IaC", "sub": "Terraform", "icon": "terraform", "color": "#844FBA" },
+      { "title": "Deploy", "sub": "EKS + Helm", "icon": "kubernetes", "color": "#326CE5" },
+      { "title": "Observe", "sub": "Prom + Graf", "icon": "prometheus", "color": "#E6522C" }
+    ]
+  },
+  "about": {
+    "command": "git log --graph --oneline -n 4",
+    "commits": [
+      {
+        "message": "feat(cloud): architecting AWS EKS, Terraform & CI/CD automation @ Gremio",
+        "date": "Present",
+        "color": "#10B981"
+      },
+      {
+        "message": "deploy(k8s): zero-downtime blue-green rollouts with Helm & NGINX Ingress",
+        "date": "2026-10",
+        "color": "#38BDF8"
+      },
+      {
+        "message": "infra(iac): multi-cloud Kubernetes + self-healing workflow pipelines",
+        "date": "2026-06",
+        "color": "#A855F7"
+      },
+      {
+        "message": "init(devops): containerized microservices, Linux automation & AWS cloud",
+        "date": "2023-09",
+        "color": "#F59E0B"
+      }
+    ]
+  },
+  "stack": {
+    "command": "ls ~/cloud-devops-stack | wc -l",
+    "tools": [
+      { "name": "AWS", "slug": "amazonwebservices", "color": "#FF9900" },
+      { "name": "Kubernetes", "slug": "kubernetes", "color": "#326CE5" },
+      { "name": "Terraform", "slug": "terraform", "color": "#844FBA" },
+      { "name": "Docker", "slug": "docker", "color": "#2496ED" },
+      { "name": "Helm", "slug": "helm", "color": "#277A9F" },
+      { "name": "GH Actions", "slug": "githubactions", "color": "#2088FF" },
+      { "name": "Jenkins", "slug": "jenkins", "color": "#D24939" },
+      { "name": "Linux", "slug": "linux", "color": "#F59E0B" },
+      { "name": "Prometheus", "slug": "prometheus", "color": "#E6522C" },
+      { "name": "Grafana", "slug": "grafana", "color": "#F46800" },
+      { "name": "ArgoCD", "slug": "argo", "color": "#EF7B4D" },
+      { "name": "NGINX", "slug": "nginx", "color": "#009639" },
+      { "name": "Ansible", "slug": "ansible", "color": "#EE0000" },
+      { "name": "Python", "slug": "python", "color": "#3776AB" },
+      { "name": "Bash", "slug": "gnubash", "color": "#4EAA25" },
+      { "name": "MongoDB", "slug": "mongodb", "color": "#47A248" }
+    ]
+  },
+  "projects": {
+    "command": "kubectl get deployments -n flagship-projects",
+    "items": [
+      {
+        "name": "nexus-arena",
+        "url": "https://github.com/Chandra-pwr/nexus-arena",
+        "description": "Multi-cloud gaming tournament infra spanning AWS, Azure, Kubernetes & CI/CD.",
+        "language": "HCL",
+        "languageColor": "#844FBA",
+        "accent": "#A855F7",
+        "tags": ["AWS", "Kubernetes", "CI/CD"]
+      },
+      {
+        "name": "cinebook",
+        "url": "https://github.com/Chandra-pwr/cinebook",
+        "description": "Ticket booking platform with Docker Compose, Prometheus monitoring & CI/CD.",
+        "language": "JavaScript",
+        "languageColor": "#F1E05A",
+        "accent": "#38BDF8",
+        "tags": ["Docker", "Prometheus", "CI/CD"]
+      },
+      {
+        "name": "edublitz-b2b-medical-erp",
+        "url": "https://github.com/Chandra-pwr/edublitz-b2b-medical-erp",
+        "description": "B2B medical ERP platform built for containerized cloud & CI/CD workflows.",
+        "language": "Java / ERP",
+        "languageColor": "#F97316",
+        "accent": "#F59E0B",
+        "tags": ["Java", "Docker", "CI/CD"]
+      },
+      {
+        "name": "blue-green-deployment-eks",
+        "url": "https://github.com/Chandra-pwr/blue-green-deployment-eks",
+        "description": "Zero-downtime Blue-Green traffic shifting on AWS EKS using Helm & Ingress.",
+        "language": "Helm / K8s",
+        "languageColor": "#326CE5",
+        "accent": "#10B981",
+        "tags": ["AWS EKS", "Helm", "Zero-Downtime"]
+      }
+    ]
+  },
+  "links": [
+    {
+      "label": "GitHub",
+      "handle": "@Chandra-pwr",
+      "url": "https://github.com/Chandra-pwr",
+      "slug": "github",
+      "color": "#A855F7"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "Connect",
+      "url": "https://www.linkedin.com",
+      "slug": "linkedin",
+      "color": "#0A66C2"
+    },
+    {
+      "label": "Email",
+      "handle": "chandraprakash...",
+      "url": "mailto:chandraprakashdigarse5@gmail.com",
+      "slug": "gmail",
+      "color": "#EA4335"
+    },
+    {
+      "label": "Repositories",
+      "handle": "19+ Public",
+      "url": "https://github.com/Chandra-pwr?tab=repositories",
+      "slug": "cloudflare",
+      "color": "#F97316"
+    }
+  ],
+  "footer": {
+    "command": "terraform apply && git push origin main",
+    "doneText": "Infrastructure & profile up-to-date"
+  }
+}
