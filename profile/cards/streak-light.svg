@@ -422,6 +422,7 @@ text { font-family: 'JBMono', ui-monospace, SFMono-Regular, Menlo, monospace; }
 <rect class=""  x="873.5" y="94.5" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
 <rect class=""  x="873.5" y="111.0" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
 <rect class=""  x="873.5" y="127.5" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
+<rect class=""  x="873.5" y="144.0" width="13" height="13" rx="3" fill="#E2E8F0" opacity="0.5"/>
     
       <rect class="panel-bg" x="918" y="62" width="334" height="60" rx="9"/>
       <rect x="930" y="78" width="10" height="28" rx="3" fill="#10B981"/>
